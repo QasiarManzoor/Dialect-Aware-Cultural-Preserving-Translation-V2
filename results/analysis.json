@@ -1,0 +1,174 @@
+{
+  "decontamination": {
+    "removed": 143,
+    "remaining": 22944
+  },
+  "did": {
+    "acc": 0.995,
+    "macro_f1": 0.9949998276486935,
+    "confusion": [
+      [
+        199,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        200,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        197,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        200
+      ]
+    ],
+    "report": {
+      "egy": {
+        "precision": 0.9851485148514851,
+        "recall": 0.995,
+        "f1-score": 0.9900497512437811,
+        "support": 200.0
+      },
+      "glf": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "lev": {
+        "precision": 1.0,
+        "recall": 0.985,
+        "f1-score": 0.9924433249370277,
+        "support": 200.0
+      },
+      "mgr": {
+        "precision": 0.9950248756218906,
+        "recall": 1.0,
+        "f1-score": 0.9975062344139651,
+        "support": 200.0
+      },
+      "accuracy": 0.995,
+      "macro avg": {
+        "precision": 0.9950433476183439,
+        "recall": 0.995,
+        "f1-score": 0.9949998276486935,
+        "support": 800.0
+      },
+      "weighted avg": {
+        "precision": 0.9950433476183439,
+        "recall": 0.995,
+        "f1-score": 0.9949998276486934,
+        "support": 800.0
+      }
+    }
+  },
+  "fit_times": {
+    "lm": 1.08101487159729,
+    "did": 6.003490447998047,
+    "lex": 35.417094230651855,
+    "lex_ng": 36.1167254447937,
+    "mem": 1.5639376640319824
+  },
+  "significance": {
+    "egy": {
+      "ci": [
+        16.89741668547878,
+        18.882407362156126
+      ],
+      "Source copy": {
+        "delta": 3.4039560415278007,
+        "p": 0.0
+      },
+      "Lexical transfer (ungated)": {
+        "delta": 1.740203419035641,
+        "p": 0.0
+      },
+      "DACTS w/o LM reranking": {
+        "delta": 0.08990911642128552,
+        "p": 0.152
+      },
+      "Fuzzy TM retrieval only": {
+        "delta": 15.932030886586672,
+        "p": 0.0
+      }
+    },
+    "glf": {
+      "ci": [
+        18.733505279776974,
+        20.850201931257452
+      ],
+      "Source copy": {
+        "delta": 7.150013453608322,
+        "p": 0.0
+      },
+      "Lexical transfer (ungated)": {
+        "delta": 1.97468220994692,
+        "p": 0.0
+      },
+      "DACTS w/o LM reranking": {
+        "delta": 0.30913668327920973,
+        "p": 0.001
+      },
+      "Fuzzy TM retrieval only": {
+        "delta": 14.784532429747715,
+        "p": 0.0
+      }
+    },
+    "lev": {
+      "ci": [
+        11.179491355266665,
+        12.735093047296631
+      ],
+      "Source copy": {
+        "delta": 6.287318357466325,
+        "p": 0.0
+      },
+      "Lexical transfer (ungated)": {
+        "delta": 0.5369634142636421,
+        "p": 0.018
+      },
+      "DACTS w/o LM reranking": {
+        "delta": -0.12447649502219349,
+        "p": 0.911
+      },
+      "Fuzzy TM retrieval only": {
+        "delta": 10.424700889798856,
+        "p": 0.0
+      }
+    },
+    "mgr": {
+      "ci": [
+        17.012037326301954,
+        18.886229179093483
+      ],
+      "Source copy": {
+        "delta": 5.070071829311196,
+        "p": 0.0
+      },
+      "Lexical transfer (ungated)": {
+        "delta": 1.4529171000790626,
+        "p": 0.0
+      },
+      "DACTS w/o LM reranking": {
+        "delta": -0.16474602242890768,
+        "p": 0.996
+      },
+      "Fuzzy TM retrieval only": {
+        "delta": 15.681823869659421,
+        "p": 0.0
+      }
+    }
+  },
+  "peak_mem_mb": 711.9609375,
+  "total_train_time": 80.18226265907288
+}

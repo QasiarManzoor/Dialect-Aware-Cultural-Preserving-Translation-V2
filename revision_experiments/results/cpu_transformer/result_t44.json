@@ -1,0 +1,23 @@
+{
+ "train_seconds": 44.418848514556885,
+ "egy": {
+  "BLEU": 0.0,
+  "chrF": 0.0
+ },
+ "glf": {
+  "BLEU": 0.0,
+  "chrF": 0.0
+ },
+ "lev": {
+  "BLEU": 0.0,
+  "chrF": 0.0
+ },
+ "mgr": {
+  "BLEU": 0.0,
+  "chrF": 0.0
+ },
+ "macro": {
+  "BLEU": 0.0,
+  "chrF": 0.0
+ }
+}

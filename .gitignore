@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dataset (fetched by scripts/download_data.sh, not redistributed)
+data/
+
+# Large regenerable caches
+results/*.parquet
+results/*.pkl
+results/*.log
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.synctex.gz
+
+# revision experiments: regenerated intermediate files
+revision_experiments/results/work/
+.ipynb_checkpoints/

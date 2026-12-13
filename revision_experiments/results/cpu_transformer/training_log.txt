@@ -1,0 +1,28 @@
+params 7652160
+t44 {"train_seconds": 44.4, "egy": [0.0, 0.0], "glf": [0.0, 0.0], "lev": [0.0, 0.0], "mgr": [0.0, 0.0], "macro": [0.0, 0.0]}
+epoch 1 step 191 train_s 163 loss 7.542 dev_chrF 5.02
+epoch 2 step 381 train_s 327 loss 7.187 dev_chrF 7.80
+epoch 3 step 571 train_s 486 loss 6.627 dev_chrF 11.59
+t600 {"train_seconds": 600.6, "egy": [1.29, 15.36], "glf": [3.07, 20.14], "lev": [0.81, 14.73], "mgr": [0.75, 13.83], "macro": [1.48, 16.02]}
+epoch 4 step 762 train_s 645 loss 6.119 dev_chrF 19.03
+epoch 5 step 952 train_s 805 loss 5.005 dev_chrF 25.69
+epoch 6 step 1142 train_s 965 loss 4.579 dev_chrF 30.40
+epoch 7 step 1334 train_s 1128 loss 4.129 dev_chrF 31.75
+epoch 8 step 1525 train_s 1295 loss 3.410 dev_chrF 33.58
+epoch 9 step 1716 train_s 1454 loss 3.113 dev_chrF 34.05
+epoch 10 step 1906 train_s 1613 loss 3.324 dev_chrF 34.78
+epoch 11 step 2096 train_s 1780 loss 3.461 dev_chrF 35.76
+epoch 12 step 2287 train_s 1944 loss 3.053 dev_chrF 35.16
+epoch 13 step 2476 train_s 2108 loss 2.604 dev_chrF 34.90
+epoch 14 step 2667 train_s 2270 loss 3.086 dev_chrF 35.12
+epoch 15 step 2857 train_s 2431 loss 2.876 dev_chrF 36.06
+epoch 16 step 3047 train_s 2587 loss 4.115 dev_chrF 35.08
+epoch 17 step 3238 train_s 2752 loss 2.906 dev_chrF 35.09
+epoch 18 step 3428 train_s 2912 loss 2.584 dev_chrF 35.33
+epoch 19 step 3618 train_s 3071 loss 2.131 dev_chrF 35.65
+epoch 20 step 3808 train_s 3225 loss 3.079 dev_chrF 34.91
+epoch 21 step 3998 train_s 3379 loss 2.651 dev_chrF 35.85
+epoch 22 step 4188 train_s 3536 loss 2.519 dev_chrF 35.69
+epoch 23 step 4266 train_s 3600 loss 2.466 dev_chrF 34.81
+best {"train_seconds": 2430.5, "egy": [7.34, 31.91], "glf": [11.78, 39.25], "lev": [6.63, 32.09], "mgr": [5.53, 30.38], "macro": [7.82, 33.41]}
+DONE

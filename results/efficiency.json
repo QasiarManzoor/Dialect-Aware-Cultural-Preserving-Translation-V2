@@ -1,0 +1,14 @@
+{
+  "component_train_times": {
+    "MSA trigram LM": 1.22,
+    "S1 dialect ID": 6.36,
+    "S2 lexical transfer": 34.07,
+    "S3 fuzzy memory": 1.5,
+    "S4 fusion gate": 0.71
+  },
+  "train_total_sec": 43.9,
+  "peak_mem_mb": 670.1,
+  "inference_total_sec": 0.1,
+  "inference_sent_per_sec": 64320.6,
+  "n_test": 8000
+}

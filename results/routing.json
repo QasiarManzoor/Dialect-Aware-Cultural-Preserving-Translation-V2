@@ -1,0 +1,18 @@
+{
+  "egy": {
+    "mem_above_floor": 53,
+    "n": 2000
+  },
+  "glf": {
+    "mem_above_floor": 155,
+    "n": 2000
+  },
+  "lev": {
+    "mem_above_floor": 34,
+    "n": 2000
+  },
+  "mgr": {
+    "mem_above_floor": 22,
+    "n": 2000
+  }
+}

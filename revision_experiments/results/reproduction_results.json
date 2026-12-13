@@ -1,0 +1,203 @@
+{
+ "fit_times": {
+  "lm": 0.6385114192962646,
+  "did": 3.6783287525177,
+  "lex": 23.440178394317627,
+  "mem": 0.912102460861206,
+  "gate": 0.5249152183532715
+ },
+ "decont": {
+  "removed": 143,
+  "remaining": 22944
+ },
+ "egy": {
+  "copy": {
+   "BLEU": 14.496617036978309,
+   "chrF": 38.91773960939339
+  },
+  "reported": {
+   "BLEU": 17.90057307850611,
+   "chrF": 43.87106748368239
+  },
+  "reported_pred": {
+   "BLEU": 17.900231949518002,
+   "chrF": 43.8676320210771
+  },
+  "full_gold": {
+   "BLEU": 17.810663962084824,
+   "chrF": 44.138225991272975
+  },
+  "full_pred": {
+   "BLEU": 17.81031961167697,
+   "chrF": 44.13480054251385
+  },
+  "nolm": {
+   "BLEU": 17.810663962084824,
+   "chrF": 44.138225991272975
+  },
+  "choice_gold": {
+   "1": 2000
+  },
+  "choice_pred": {
+   "1": 2000
+  },
+  "did_test_acc": 0.998,
+  "markers": {
+   "tokens": 89,
+   "sentences": 77,
+   "kept_locked": 89,
+   "kept_unlocked": 86
+  },
+  "tokens": {
+   "n": 23161,
+   "below_tau": 10870,
+   "markers": 89,
+   "below_tau_or_marker": 10873,
+   "changed_reported": 7126,
+   "in_msa_side": 19157
+  }
+ },
+ "glf": {
+  "copy": {
+   "BLEU": 12.665198507289942,
+   "chrF": 40.67564602932407
+  },
+  "reported": {
+   "BLEU": 19.815211960898264,
+   "chrF": 49.5445641003457
+  },
+  "reported_pred": {
+   "BLEU": 19.805845816425578,
+   "chrF": 49.53634592298354
+  },
+  "full_gold": {
+   "BLEU": 19.502072446178097,
+   "chrF": 49.242295366423164
+  },
+  "full_pred": {
+   "BLEU": 19.49267152824204,
+   "chrF": 49.23414111276507
+  },
+  "nolm": {
+   "BLEU": 19.506075277619054,
+   "chrF": 49.25824584303594
+  },
+  "choice_gold": {
+   "1": 1999,
+   "2": 1
+  },
+  "choice_pred": {
+   "1": 1999,
+   "2": 1
+  },
+  "did_test_acc": 0.9925,
+  "markers": {
+   "tokens": 151,
+   "sentences": 136,
+   "kept_locked": 151,
+   "kept_unlocked": 139
+  },
+  "tokens": {
+   "n": 17537,
+   "below_tau": 8757,
+   "markers": 151,
+   "below_tau_or_marker": 8769,
+   "changed_reported": 5053,
+   "in_msa_side": 13626
+  }
+ },
+ "lev": {
+  "copy": {
+   "BLEU": 5.67764473092359,
+   "chrF": 32.33133674754763
+  },
+  "reported": {
+   "BLEU": 11.964963088389915,
+   "chrF": 42.10874360098914
+  },
+  "reported_pred": {
+   "BLEU": 11.960575774987184,
+   "chrF": 42.098045387851585
+  },
+  "full_gold": {
+   "BLEU": 12.089439583412108,
+   "chrF": 42.565011711796174
+  },
+  "full_pred": {
+   "BLEU": 12.085067350071139,
+   "chrF": 42.55416171656448
+  },
+  "nolm": {
+   "BLEU": 12.089439583412108,
+   "chrF": 42.565011711796174
+  },
+  "choice_gold": {
+   "1": 2000
+  },
+  "choice_pred": {
+   "1": 2000
+  },
+  "did_test_acc": 0.998,
+  "markers": {
+   "tokens": 201,
+   "sentences": 174,
+   "kept_locked": 201,
+   "kept_unlocked": 189
+  },
+  "tokens": {
+   "n": 16921,
+   "below_tau": 7651,
+   "markers": 201,
+   "below_tau_or_marker": 7663,
+   "changed_reported": 5917,
+   "in_msa_side": 13121
+  }
+ },
+ "mgr": {
+  "copy": {
+   "BLEU": 12.86679822224406,
+   "chrF": 40.759519522197294
+  },
+  "reported": {
+   "BLEU": 17.936870051555257,
+   "chrF": 47.49704304332128
+  },
+  "reported_pred": {
+   "BLEU": 17.933836124649936,
+   "chrF": 47.49050234719211
+  },
+  "full_gold": {
+   "BLEU": 18.101616073984165,
+   "chrF": 47.7481459724772
+  },
+  "full_pred": {
+   "BLEU": 18.098164285742413,
+   "chrF": 47.741526663779545
+  },
+  "nolm": {
+   "BLEU": 18.101616073984165,
+   "chrF": 47.7481459724772
+  },
+  "choice_gold": {
+   "1": 2000
+  },
+  "choice_pred": {
+   "1": 2000
+  },
+  "did_test_acc": 0.998,
+  "markers": {
+   "tokens": 290,
+   "sentences": 249,
+   "kept_locked": 290,
+   "kept_unlocked": 283
+  },
+  "tokens": {
+   "n": 21255,
+   "below_tau": 9505,
+   "markers": 290,
+   "below_tau_or_marker": 9515,
+   "changed_reported": 5626,
+   "in_msa_side": 14280
+  }
+ }
+}

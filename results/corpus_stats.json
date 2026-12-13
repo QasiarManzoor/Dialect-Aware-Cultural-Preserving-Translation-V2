@@ -1,0 +1,54 @@
+{
+  "egy": {
+    "train_pairs": 9099,
+    "unique_src": 3331,
+    "dev_pairs": 200,
+    "test_src": 2000,
+    "test_refs": 3,
+    "src_tok_mean": 12.51,
+    "tgt_tok_mean": 12.4,
+    "src_vocab": 11264,
+    "tgt_vocab": 19284,
+    "mean_conf": 0.8317,
+    "oov_rate": 0.3658
+  },
+  "glf": {
+    "train_pairs": 6575,
+    "unique_src": 3135,
+    "dev_pairs": 200,
+    "test_src": 2000,
+    "test_refs": 3,
+    "src_tok_mean": 9.01,
+    "tgt_tok_mean": 9.97,
+    "src_vocab": 10065,
+    "tgt_vocab": 12051,
+    "mean_conf": 1.0,
+    "oov_rate": 0.3666
+  },
+  "lev": {
+    "train_pairs": 4101,
+    "unique_src": 3117,
+    "dev_pairs": 200,
+    "test_src": 2000,
+    "test_refs": 2,
+    "src_tok_mean": 9.2,
+    "tgt_tok_mean": 9.86,
+    "src_vocab": 9577,
+    "tgt_vocab": 9521,
+    "mean_conf": 1.0,
+    "oov_rate": 0.5058
+  },
+  "mgr": {
+    "train_pairs": 3312,
+    "unique_src": 2750,
+    "dev_pairs": 200,
+    "test_src": 2000,
+    "test_refs": 2,
+    "src_tok_mean": 10.67,
+    "tgt_tok_mean": 10.68,
+    "src_vocab": 11488,
+    "tgt_vocab": 10522,
+    "mean_conf": 0.882,
+    "oov_rate": 0.5319
+  }
+}

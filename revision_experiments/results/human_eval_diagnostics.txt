@@ -1,0 +1,33 @@
+== Completeness and integrity
+Annotator_A1.xlsx: rows 200 | empty {'Adequacy A': 0, 'Fluency A': 0, 'Markers A': 132, 'Adequacy B': 0, 'Fluency B': 0, 'Markers B': 132} | text unchanged: True | identical pairs 3, rated identically: True
+Annotator_A2.xlsx: rows 200 | empty {'Adequacy A': 0, 'Fluency A': 0, 'Markers A': 125, 'Adequacy B': 0, 'Fluency B': 0, 'Markers B': 125} | text unchanged: True | identical pairs 3, rated identically: True
+Annotator_A3.xlsx: rows 200 | empty {'Adequacy A': 0, 'Fluency A': 0, 'Markers A': 115, 'Adequacy B': 0, 'Fluency B': 0, 'Markers B': 115} | text unchanged: True | identical pairs 3, rated identically: True
+
+== Exact two-sided Wilcoxon p-values (DACTS vs source copy, item means)
+Adequacy: all 3.21e-26 | egy 4.87e-07 | glf 5.09e-07 | lev 6.79e-09 | mgr 6.06e-08
+Fluency: all 6.53e-31 | egy 3.56e-07 | glf 3.20e-09 | lev 1.18e-09 | mgr 2.47e-09
+
+== Per annotator
+A1: adequacy DACTS 4.34 / copy 5.00 | fluency DACTS 2.94 / copy 2.03 | DACTS more fluent 0.510, equal 0.490, less 0.000 | DACTS less adequate 0.465
+A2: adequacy DACTS 4.18 / copy 4.99 | fluency DACTS 3.91 / copy 3.27 | DACTS more fluent 0.480, equal 0.450, less 0.070 | DACTS less adequate 0.575
+A3: adequacy DACTS 3.79 / copy 5.00 | fluency DACTS 4.20 / copy 2.40 | DACTS more fluent 0.865, equal 0.090, less 0.045 | DACTS less adequate 0.705
+
+== Pairwise Spearman correlation over all 400 outputs
+Adequacy A1-A2: 0.851
+Adequacy A1-A3: 0.828
+Adequacy A2-A3: 0.839
+Fluency A1-A2: 0.336
+Fluency A1-A3: 0.447
+Fluency A2-A3: 0.492
+
+Krippendorff alpha on the direction of the fluency difference (nominal): 0.078
+Item-level DACTS adequacy (mean of 3): =5 0.260 | >=4 0.635 | <=3 0.150
+
+== Marker judgements (blank = no marker in the annotator's view)
+items judged to contain a marker, per annotator: {'A1': 68, 'A2': 75, 'A3': 85}
+lexicon items      DACTS        preserved 0.951 (n=164)
+lexicon items      Source copy  preserved 1.000 (n=164)
+non-lexicon items  DACTS        preserved 0.672 (n=64)
+non-lexicon items  Source copy  preserved 1.000 (n=64)
+all judged items   DACTS        preserved 0.873 (n=228)
+all judged items   Source copy  preserved 1.000 (n=228)
